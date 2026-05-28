@@ -18,7 +18,7 @@ import Layout from "./components/Layout";
 
 export default function App() {
   return (
-    <Router>
+    <Router basename="/aquaia-reto/">
       <Routes>
         {/* Onboarding and Auth (Standalone Screens) */}
         <Route path="/" element={<Welcome />} />
@@ -28,69 +28,69 @@ export default function App() {
         <Route path="/chat" element={<Chat />} />
 
         {/* Dashboard and Core App features (Wrapped in global Voice/Tab Layout) */}
-        <Route 
-          path="/recomendacion-ia" 
+        <Route
+          path="/recomendacion-ia"
           element={
             <Layout>
               <AiRecommendation />
             </Layout>
-          } 
+          }
         />
-        <Route 
-          path="/panel-control" 
+        <Route
+          path="/panel-control"
           element={
             <Layout>
               <Dashboard />
             </Layout>
-          } 
+          }
         />
-        <Route 
-          path="/mis-fincas" 
+        <Route
+          path="/mis-fincas"
           element={
             <Layout>
               <Farms />
             </Layout>
-          } 
+          }
         />
-        <Route 
-          path="/monitoreo" 
+        <Route
+          path="/monitoreo"
           element={
             <Layout>
               <Monitoring />
             </Layout>
-          } 
+          }
         />
-        <Route 
-          path="/ingreso-manual" 
+        <Route
+          path="/ingreso-manual"
           element={
             <Layout>
               <ManualEntry />
             </Layout>
-          } 
+          }
         />
-        <Route 
-          path="/reportes" 
+        <Route
+          path="/reportes"
           element={
             <Layout>
               <Reports />
             </Layout>
-          } 
+          }
         />
-        <Route 
-          path="/alertas" 
+        <Route
+          path="/alertas"
           element={
             <Layout>
               <Alerts />
             </Layout>
-          } 
+          }
         />
-        <Route 
-          path="/perfil" 
+        <Route
+          path="/perfil"
           element={
             <Layout>
               <Profile />
             </Layout>
-          } 
+          }
         />
 
         {/* Fallback route */}
